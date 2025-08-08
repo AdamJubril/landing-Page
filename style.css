@@ -1,0 +1,189 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+header{
+  background-color: #1f2937;
+}
+
+header nav{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 5px 0;
+}
+
+.logo{
+  width: 40%;
+  height: 100px;
+  display: flex;
+  align-items: center;
+
+}
+
+.logo figcaption{
+  font-size: 48px;
+  color: #f9faf8;
+  flex-wrap: nowrap;
+  padding-left: 10px;
+}
+
+header nav ul{
+  display: inline-flex;
+}
+
+header nav ul li{
+  padding: 0 10px;
+  list-style: none;
+}
+
+header nav ul li a{
+  text-decoration: none;
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+.hero-container{
+  background-color: #1f2937;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.hero-text h1{
+  font-size: 48px;
+  color: #f9faf8;
+  font-weight: 900;
+}
+
+.hero-text p{
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+.hero-text button{
+  background-color: #3882f6;
+  border: none;
+  padding: 6px;
+  border-radius: 6px;
+  margin-top: 10px;
+  color: #f9faf8;
+  cursor: pointer;
+}
+
+.info{
+  text-align: center;
+  padding: 20px 0;
+}
+
+.info h2{
+  font-size: 36px;
+  font-weight: 900;
+  color: #1f2937;
+}
+
+.vacations{
+  width: 80%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin: 10px auto;
+}
+
+.card{
+  width: 20%;
+  border: 2px solid #3882f6;
+}
+
+.card img{
+  width: 100%;
+  display: block;
+}
+
+.testimony{
+  height: 50vh;
+  text-align: center;
+  padding: 20px 0;
+  background-color: #e5e7eb;
+}
+
+.testimony-text{
+   font-size: 36px;
+   font-style: italic;
+   color: #1f2937;
+   margin: 10px auto;
+}
+
+.feedback-container{
+  height: 50vh;
+  display: flex;
+  align-items: center;
+}
+
+.feedback{
+  width: 80%;
+  background-color: #3882f6;
+  color: #f9faf8;
+  margin: 10px auto;
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.sign-up{
+  width: 10%;
+  padding: 4px 8px;
+  background-color: transparent;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  color: #f9faf8;
+  cursor: pointer;
+}
+
+footer{
+  background-color: #1f2937;
+  bottom: 0;
+}
+
+footer nav{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 20px 0;
+}
+
+footer nav ul{
+  display: inline-flex;
+}
+
+footer nav ul li{
+  padding: 0 10px;
+  list-style: none;
+}
+
+footer nav ul li a{
+  text-decoration: none;
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+footer .logo{
+  width: 20%;
+  height: 5%;
+  display: flex;
+  align-items: center;
+}
+
+footer .logo figcaption{
+  font-size: 18px;
+  color: #f9faf8;
+  flex-wrap: nowrap;
+  padding-left: 5px;
+}
